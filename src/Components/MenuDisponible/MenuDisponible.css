@@ -1,0 +1,57 @@
+#menuDisponible{
+    flex: 1 1 450px;
+    padding: 20px;
+    border: 1px solid #c9b79c;
+    border-radius: 10px;
+    background-color: white;
+    h2{
+        margin-bottom: 4px;
+        color: #7a3e12;
+    }
+    #ayuda{
+        margin-bottom: 15px;
+        color: #777;
+        font-size: 0.9rem;
+    }
+    .plato{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 8px;
+        padding: 15px;
+        margin-bottom: 10px;
+        border: 2px solid #e6dccb;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: 0.2s;
+        h3{
+            font-size: 1rem;
+        }
+        .precio{
+            font-weight: bold;
+            color: #2e7d32;
+        }
+        span{
+            width: 100%;
+            font-size: 0.8rem;
+            color: #b71c1c;
+        }
+    }
+    .plato:hover{
+        border-color: #7a3e12;
+        background-color: #fbf6ee;
+    }
+    .elegido{
+        border-color: #7a3e12;
+        background-color: #f6e7d2;
+    }
+    .agotado{
+        opacity: 0.5;
+        cursor: not-allowed;
+    }
+    .agotado:hover{
+        border-color: #e6dccb;
+        background-color: white;
+    }
+}
